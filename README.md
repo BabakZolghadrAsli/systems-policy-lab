@@ -1,7 +1,5 @@
 # Systems Policy Lab
 
-An interactive tool for understanding "Systems Thinking" in environmental modeling and policy-making.
-
 An interactive teaching platform for systems thinking, environmental management and sustainability.
 
 ## Atmospheric carbon bathtub
